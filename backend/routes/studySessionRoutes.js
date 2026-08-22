@@ -4,10 +4,19 @@ import {
   getStudySessions,
   createStudySession,
   updateStudySession,
-  deleteStudySession
+  deleteStudySession,
+  getStudySessionsByStudent,
+  getStudySessionsByCourse,
+  getStudySessionStats
 } from "../controllers/studySessionController.js";
 
 const router = express.Router();
+
+router.get("/stats", getStudySessionStats);
+
+router.get("/student/:studentId", getStudySessionsByStudent);
+
+router.get("/course/:courseId", getStudySessionsByCourse);
 
 router.get("/", getStudySessions);
 

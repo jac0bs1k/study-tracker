@@ -13,9 +13,10 @@ const studySessionSchema = new mongoose.Schema({
   },
 
   productivityScore: {
-    type: Number,
-    min: 1,
-    max: 10
+  type: Number,
+  required: true,
+  min: 1,
+  max: 10
   },
 
   date: {
